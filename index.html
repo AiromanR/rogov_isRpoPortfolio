@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рогов Андрей</title>
+    <link rel="shortcut icon" href="images/stars-couple-of-different-sizes.svg">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero__title">Рогов Андрей</h1>
+            <p class="hero__description">Превращаю сложные задачи в удобные интерфейсы</p>
+            <a href="#contact" class="btn  hero__btn">Связаться со мной</a>
+            <a href="#projects" class="btn">Смотреть проекты</a>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="about__title">О себе</h2>
+            <p class="about__text">Я студент колледжа ЕКТС, увлекаюсь веб-разработкой. Интересуюсь фронтенд и бекенд, особенно различными CMS.</p>
+            <h3 class="about__subtitle">Технический стек</h3>
+            <div class="tech-stack">
+                <div class="tech-stack__item">HTML</div>
+                <div class="tech-stack__item">Css</div>
+                <div class="tech-stack__item">JavaScript</div>
+                <div class="tech-stack__item">Php</div>
+                <div class="tech-stack__item">C#</div>
+                <div class="tech-stack__item">C++</div>
+            </div>
+            <div class="about__links">
+                <a href="https://github.com/AiromanR" class="btn" target="_blank">GitHub</a>
+                <a href="резюме.txt" class="btn" download>Скачать резюме</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="projects__title">Мои проекты</h2>
+            <div class="projects__grid">
+                <div class="project-card">
+                    <img src="images/ScreenProjectOne.png" alt="Скриншот проекта 1" class="project-card__image">
+                    <h3 class="project-card__title">Проект 1: Сайт онлайн школы</h3>
+                    <p class="project-card__description">Сайт для демонстрации навыков. Активное использование библиотек.</p>
+                    <p class="project-card__stack">Стек: HTML, CSS, JavaScript, jQuery</p>
+                    <a href="https://github.com/AiromanR/Createx" target="_blank" class="project-card__link">GitHub</a>
+                    <a href="https://airomanr.github.io/Createx/" target="_blank" class="project-card__link">Демо</a>
+                </div>
+                <div class="project-card">
+                    <img src="/images/ScreenProjectTwo.png" alt="Скриншот проекта 2" class="project-card__image">
+                    <h3 class="project-card__title">Проект 2: Сайт недвижимости</h3>
+                    <p class="project-card__description">Сайт для освоения новых навыков. Использование предпроцессора SCSS</p>
+                    <p class="project-card__stack">Стек: HTML, SCSS, JavaScript,</p>
+                    <a href="https://github.com/AiromanR/LoftScss" target="_blank" class="project-card__link">GitHub</a>
+                    <a href="https://airomanr.github.io/LoftScss/" target="_blank" class="project-card__link">Демо</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="skills__title">Навыки и образование</h2>
+            <h3 class="skills__subtitle">Hard Skills</h3>
+            <ul class="skills__list">
+                <li class="skills__item">HTML/CSS/JS (продвинутый)</li>
+                <li class="skills__item">Wordpress (средний)</li>
+                <li class="skills__item">Php (средний)</li>
+                <li class="skills__item">C# (средний)</li>
+                <li class="skills__item">С++ (начальный)</li>
+            </ul>
+            <h3 class="skills__subtitle">Образование</h3>
+            <p class="skills__text">ГАПОУ СО "ЕКТС", Специальность: 09.02.07 "Информационные системы и программирование"</p>
+            <h3 class="skills__subtitle">Курсы и сертификаты</h3>
+            <p class="skills__text">КОД будущего (2025)</p>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="services__title">Чем могу быть полезен</h2>
+            <ul class="services__list">
+                <li class="services__item">Верстка сайтов (HTML/CSS/JS)</li>
+                <li class="services__item">Настройка CMS (WordPress, Joomla, Opencart)</li>
+                <li class="services__item">Натяжка на CMS (WordPress)</li>
+                <li class="services__item">Починка различных проблем с сайтами</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="contact__title">Контакты</h2>
+            <form action="mailto:andrey_rogov_06@mail.ru" method="post" enctype="text/plain" class="contact__form">
+                <input type="text" name="name" placeholder="Имя" required class="contact__input">
+                <input type="email" name="email" placeholder="Email" required class="contact__input">
+                <textarea name="message" placeholder="Сообщение" required class="contact__textarea"></textarea>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+            <div class="social-links">
+                <a href="https://t.me/AiromanR" target="_blank" class="social-links__link">Telegram</a>
+                <a href="https://github.com/AiromanR" target="_blank" class="social-links__link">GitHub</a>
+                <a href="mailto:andrey_rogov_06@mail.ru" class="social-links__link">Email: andrey_rogov_06@mail.ru</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
